@@ -2,6 +2,7 @@ export 'src/always.dart';
 export 'src/id.dart';
 export 'src/join.dart';
 export 'src/measure.dart';
+export 'src/misc.dart';
 export 'src/num.dart';
 export 'src/present.dart';
 export 'src/print.dart';
