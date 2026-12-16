@@ -2,6 +2,7 @@ export 'src/eq/eq.dart';
 export 'src/eq/eq_base.dart';
 export 'src/eq/eqs/by.dart';
 export 'src/eq/eqs/default.dart';
+export 'src/eq/eqs/identity.dart';
 export 'src/eq/eqs/iterable.dart';
 export 'src/eq/eqs/list.dart';
 export 'src/eq/eqs/map.dart';

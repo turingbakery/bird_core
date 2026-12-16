@@ -13,7 +13,7 @@ brings in only what it names:
 - `package:bird_core/list_indexed.dart`, `excoma.dart`, `algebra.dart`,
   `proven.dart`, `proven_path.dart`, `trotter.dart`, `ascii_tree.dart`,
   `diff.dart`, `text_table.dart`, `text_wrap.dart`, `list_diff.dart`,
-  `durations.dart`, `animation.dart`, `hook_bloc.dart`, `consumable.dart`,
+  `relational_join.dart`, `durations.dart`, `animation.dart`, `hook_bloc.dart`, `consumable.dart`,
   `benchmark.dart`, `generated_header.dart`.
 - `package:bird_core/io.dart` and `package:bird_core/package_uri.dart` use
   `dart:io`.
