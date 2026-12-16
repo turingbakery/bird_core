@@ -5,3 +5,8 @@ publish_to: none
 
 environment:
   sdk: ^3.13.0
+
+dependencies:
+  characters: ^1.4.1
+  meta: ^1.19.0
+  path: ^1.9.1
