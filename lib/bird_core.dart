@@ -1,5 +1,6 @@
 export 'src/always.dart';
 export 'src/id.dart';
+export 'src/in_place_reverse.dart';
 export 'src/join.dart';
 export 'src/measure.dart';
 export 'src/misc.dart';
