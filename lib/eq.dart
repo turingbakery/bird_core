@@ -1,5 +1,13 @@
 export 'src/eq/eq.dart';
 export 'src/eq/eq_base.dart';
+export 'src/eq/eqs/by.dart';
 export 'src/eq/eqs/default.dart';
+export 'src/eq/eqs/iterable.dart';
+export 'src/eq/eqs/list.dart';
+export 'src/eq/eqs/map.dart';
+export 'src/eq/eqs/nullable.dart';
+export 'src/eq/eqs/set.dart';
+export 'src/eq/eqs/unordered.dart';
+export 'src/eq/forbid.dart';
 export 'src/eq/map.dart';
 export 'src/eq/set.dart';
