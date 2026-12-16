@@ -1,0 +1,7 @@
+name: bird_core
+description: Type-safe core helpers (checked map/set access, typed string presenters, typed printing, timing output).
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.13.0
