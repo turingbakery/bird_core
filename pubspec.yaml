@@ -1,6 +1,6 @@
 name: bird_core
 description: Type-safe core helpers (checked map/set/list access, typed string presenters, typed printing, timing output) and collections with explicit equality and hashing (package:bird_core/eq.dart).
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/turingbakery/bird_core
 
 environment:

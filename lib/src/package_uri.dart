@@ -41,6 +41,26 @@ Directory package_root(
   return Directory.fromUri(package.root);
 }
 
+/// The closest directory above the package config of this program that holds
+/// a file or directory named [child], for example `enclosing_dir_with('.git')`
+/// for the root of a repository. Its path ends in `/`.
+Directory enclosing_dir_with(
+  String child,
+) {
+  final config = package_config_file();
+  if (config == null) {
+    throw StateError('The program has no package config. Run it with dart run, dart test or flutter test.');
+  }
+  for (Directory dir = config.absolute.parent;; dir = dir.parent) {
+    if (FileSystemEntity.typeSync('${dir.path}/$child') != FileSystemEntityType.notFound) {
+      return Directory.fromUri(Uri.directory(dir.path));
+    }
+    if (dir.parent.path == dir.path) {
+      throw StateError('No directory above ${config.path} holds $child.');
+    }
+  }
+}
+
 Uri _resolve(
   String uri,
 ) {
