@@ -18,5 +18,7 @@ export 'src/safe_iterable.dart';
 export 'src/safe_list.dart';
 export 'src/safe_type.dart';
 export 'src/terminal_colors.dart';
+export 'src/throwable.dart';
 export 'src/traversals.dart';
+export 'src/unit.dart';
 export 'src/ycombinator.dart';
